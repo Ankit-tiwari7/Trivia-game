@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Two Player Trivia Game</title>
+
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #5a8dee, #7dd3fc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    div{
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      width: 350px;
+    }
+
+    h1{
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    textarea{
+      width: 100%;
+      height: 40px;
+      margin: 10px 0;
+      padding: 8px;
+      resize: none;
+      border-radius: 8px;
+      border: 1px solid #bbb;
+      font-size: 14px;
+    }
+
+    textarea:focus{
+      outline: none;
+      border-color: #5a8dee;
+      box-shadow: 0 0 5px #5a8dee;
+    }
+
+    button{
+      margin-top: 10px;
+      width: 100%;
+      padding: 10px;
+      border: none;
+      background:#5a8dee;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover{
+      background:#3f6fd3;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div>
+    <h1>Two Player Trivia Game</h1>
+
+    <textarea placeholder="Enter player 1 name" required></textarea>
+    <textarea placeholder="Enter player 2 name" required></textarea>
+
+    <button type="submit">Submit</button>
+  </div>
+
+</body>
+</html>
